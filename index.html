@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Basketball Scoreboard</title>
+
+        <link href="https://fonts.cdnfonts.com/css/ds-digital" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <h1>BASKETBALL SCOREBOARD</h1>
+
+        <div class="container">
+            <div class="team" id="home-team">
+                <h3>HOME <span class="leader">★ LEADER</span></h3>
+
+                <div class="score">
+                    <span id="home-score"></span>
+                </div>
+
+                <div class="buttons">
+                    <button type="button" onclick="home_plus1()" aria-label="Add 1 point to Home">+1</button>
+                    <button type="button" onclick="home_plus2()" aria-label="Add 2 points to Home">+2</button>
+                    <button type="button" onclick="home_plus3()" aria-label="Add 3 points to Home">+3</button>
+                </div>
+            </div>
+
+            <div class="ball" aria-hidden="true">🏀<span>✦</span></div>
+
+            <div class="team" id="guest-team">
+                <h3>GUEST <span class="leader">★ LEADER</span></h3>
+
+                <div class="score">
+                    <span id="guest-score"></span>
+                </div>
+
+                <div class="buttons">
+                    <button type="button" onclick="guest_plus1()" aria-label="Add 1 point to Guest">+1</button>
+                    <button type="button" onclick="guest_plus2()" aria-label="Add 2 points to Guest">+2</button>
+                    <button type="button" onclick="guest_plus3()" aria-label="Add 3 points to Guest">+3</button>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" id="reset" onclick="reset_score()">RESET</button>
+
+        <script src="index.js"></script>
+    </body>
+</html>
